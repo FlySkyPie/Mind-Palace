@@ -1,10 +1,6 @@
 ---
 name: agent-zone-research
 description: "MUST use whenever the user asks to search, research, survey, investigate, look up, explore, or study a topic — even casually (\"search for X\", \"research Y\", \"survey Z\", \"find info on...\", \"look into...\", \"tell me about... using web search\"). This skill enforces the project's agent-zone research rules: file naming convention, lock file protocol, web-search-based fact gathering, APA footnotes with ISO 8601 dates, self-contained reports, zh_TW default language, and critical source reflection. Trigger on ANY research-adjacent phrasing, not only explicit \"research\" commands."
-metadata:
-  version: "1.0.0"
-  maintainer: "Ted 的 AI 學術顧問所"
-  upstream: "FlySkyPie/Mind-Palace@e40505a"
 ---
 
 # Agent Zone Research Skill
