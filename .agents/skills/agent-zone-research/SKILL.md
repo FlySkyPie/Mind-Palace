@@ -1,7 +1,6 @@
 ---
 name: agent-zone-research
-description: |
-  MUST use whenever the user asks to search, research, survey, investigate, look up, explore, or study a topic — even casually ("search for X", "research Y", "survey Z", "find info on...", "look into...", "tell me about... using web search"). This skill enforces the project's agent-zone research rules: file naming convention, lock file protocol, web-search-based fact gathering, APA footnotes with ISO 8601 dates, self-contained reports, zh_TW default language, and critical source reflection. Trigger on ANY research-adjacent phrasing, not only explicit "research" commands.
+description: "MUST use whenever the user asks to search, research, survey, investigate, look up, explore, or study a topic — even casually (\"search for X\", \"research Y\", \"survey Z\", \"find info on...\", \"look into...\", \"tell me about... using web search\"). This skill enforces the project's agent-zone research rules: file naming convention, lock file protocol, web-search-based fact gathering, APA footnotes with ISO 8601 dates, self-contained reports, zh_TW default language, and critical source reflection. Trigger on ANY research-adjacent phrasing, not only explicit \"research\" commands."
 ---
 
 # Agent Zone Research Skill
@@ -16,13 +15,13 @@ You MUST activate this skill whenever the user's request involves:
 - "Write a report on...", "document...", "research..."
 - Requests that imply gathering facts from online sources, even when phrased informally
 
-## Rules from 000_README.md
+## Core research rules
 
-These are the core rules you must enforce. Read the full [Agent Zone report rules](references/000_README.md) before starting research.
+These are the core rules you must enforce strictly before and during research.
 
 ### 1. File naming
 
-- Output goes to `agent-zone/researches/*.md` only
+- Output goes to `agent-zone/researches/*.md` only — do NOT create or place reports in subfolders (organizing reports into subfolders is reserved for humans)
 - Filename format: `(\d){5}_([a-z-]+\.md)` — five-digit number + kebab-case
 - The five digits start at `00001` and increment sequentially
 - The number is unique within `researches/*.md` — even if files are moved, the number stays claimed
@@ -62,14 +61,15 @@ Markdown is a lightweight markup language[^lml].
 [^lml]: Lightweight Markup Language (LML) — a notation for formatting text
 ```
 
-All references must use the **modified APA format** (American Psychological Association) with ISO 8601 dates instead of American date formats:
+All references must use the **modified APA 7th edition format** (American Psychological Association) with ISO 8601 dates (`YYYY-MM-DD`, `YYYY-MM`, or `YYYY`) instead of American date formats. Following APA 7th edition rules, **omit** `Retrieved YYYY-MM-DD, from` for stable or archived sources (such as journal articles with DOIs, preprints, books, and dated web articles); **include** `Retrieved YYYY-MM-DD, from URL` only for unarchived, dynamically changing sources (such as live dashboards, undated living docs, or unversioned repositories):
 
 ```
-Organization. (n.d.). Article title. Retrieved YYYY-MM-DD, from URL
-Author, A. A. (YYYY). Article title. Title of Journal, xx, xx-xx. Retrieved YYYY-MM-DD, from URL
+Author, A. A., & Author, B. B. (YYYY). Article title. *Journal Name*, *Volume*(Issue), start–end. https://doi.org/xxxxx
+Organization. (YYYY-MM-DD). *Page title*. https://example.org/...
+Organization. (n.d.). *Live or unarchived page title*. Retrieved YYYY-MM-DD, from https://example.org/...
 ```
 
-See the [APA citation examples](references/001_apa-format.md) for source-specific formats. Convert dates in those examples to ISO 8601 when writing the report.
+See the [APA 7th edition citation guide](references/001_apa-format.md) for full source-specific rules and examples (all dates are already formatted in ISO 8601).
 
 ### 5. Self-contained reports
 
