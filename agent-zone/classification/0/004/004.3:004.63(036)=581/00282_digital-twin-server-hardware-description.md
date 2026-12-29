@@ -1,0 +1,1 @@
+../../../../researches/00282_digital-twin-server-hardware-description.md

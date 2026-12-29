@@ -1,0 +1,1 @@
+../../../../researches/00472_k3s-servicelb-and-lb-alternatives.md

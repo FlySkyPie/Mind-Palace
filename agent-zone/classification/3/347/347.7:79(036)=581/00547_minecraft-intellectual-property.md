@@ -1,0 +1,1 @@
+../../../../researches/00547_minecraft-intellectual-property.md

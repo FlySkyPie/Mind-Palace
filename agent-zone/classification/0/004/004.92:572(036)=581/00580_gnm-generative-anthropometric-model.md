@@ -1,0 +1,1 @@
+../../../../researches/00580_gnm-generative-anthropometric-model.md

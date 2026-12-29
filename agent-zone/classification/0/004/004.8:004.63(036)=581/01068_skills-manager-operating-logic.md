@@ -1,0 +1,1 @@
+../../../../researches/01068_skills-manager-operating-logic.md

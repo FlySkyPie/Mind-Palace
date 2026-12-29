@@ -1,0 +1,1 @@
+../../../../researches/00942_galileo-digifusion-brand-reputation.md

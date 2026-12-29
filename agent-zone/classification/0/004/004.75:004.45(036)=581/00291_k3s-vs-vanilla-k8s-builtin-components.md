@@ -1,0 +1,1 @@
+../../../../researches/00291_k3s-vs-vanilla-k8s-builtin-components.md

@@ -1,0 +1,1 @@
+../../../../researches/00912_hsm-trust-chain-endpoint.md

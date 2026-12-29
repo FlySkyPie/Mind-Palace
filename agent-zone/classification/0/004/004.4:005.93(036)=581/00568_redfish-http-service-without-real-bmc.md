@@ -1,0 +1,1 @@
+../../../../researches/00568_redfish-http-service-without-real-bmc.md

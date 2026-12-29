@@ -1,0 +1,1 @@
+../../../../researches/00353_mof-managed-object-format.md

@@ -1,0 +1,1 @@
+../../../../researches/00567_asus-k40in-rev1-0-laptop-specs.md

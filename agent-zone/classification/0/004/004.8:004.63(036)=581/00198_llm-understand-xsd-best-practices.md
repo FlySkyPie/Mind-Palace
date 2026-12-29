@@ -1,0 +1,1 @@
+../../../../researches/00198_llm-understand-xsd-best-practices.md

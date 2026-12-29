@@ -1,0 +1,1 @@
+../../../../researches/00168_sqlgen-blob-binary-field.md

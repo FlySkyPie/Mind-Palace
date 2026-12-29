@@ -1,0 +1,1 @@
+../../../../researches/00153_cpp-shared-lib-singleton-resource-cleanup.md

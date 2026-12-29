@@ -1,0 +1,1 @@
+../../../../researches/00590_glpi-plugin-mechanism.md

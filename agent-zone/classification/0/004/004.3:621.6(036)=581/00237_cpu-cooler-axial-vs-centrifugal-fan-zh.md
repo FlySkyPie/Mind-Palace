@@ -1,0 +1,1 @@
+../../../../researches/00237_cpu-cooler-axial-vs-centrifugal-fan-zh.md

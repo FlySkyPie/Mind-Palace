@@ -1,0 +1,1 @@
+../../../../researches/00050_jira-marketplace-llm-ticket-content-review.md

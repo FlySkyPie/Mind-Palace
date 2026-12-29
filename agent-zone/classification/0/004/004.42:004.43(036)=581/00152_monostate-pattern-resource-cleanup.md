@@ -1,0 +1,1 @@
+../../../../researches/00152_monostate-pattern-resource-cleanup.md

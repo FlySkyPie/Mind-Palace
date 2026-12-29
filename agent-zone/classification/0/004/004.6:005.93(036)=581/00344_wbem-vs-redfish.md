@@ -1,0 +1,1 @@
+../../../../researches/00344_wbem-vs-redfish.md

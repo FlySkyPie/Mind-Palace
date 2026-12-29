@@ -1,0 +1,1 @@
+../../../../researches/00341_dmtf-cim-homelab.md

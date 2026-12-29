@@ -1,0 +1,1 @@
+../../../../researches/00776_glpi-9-inch-rack-support.md

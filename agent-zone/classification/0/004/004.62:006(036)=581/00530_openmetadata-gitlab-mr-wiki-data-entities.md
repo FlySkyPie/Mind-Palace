@@ -1,0 +1,1 @@
+../../../../researches/00530_openmetadata-gitlab-mr-wiki-data-entities.md

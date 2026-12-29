@@ -1,0 +1,1 @@
+../../../../researches/00858_foss-operator-multitenant-app-hosting-platform.md

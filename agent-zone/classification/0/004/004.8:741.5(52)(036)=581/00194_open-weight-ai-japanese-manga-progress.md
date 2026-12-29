@@ -1,0 +1,1 @@
+../../../../researches/00194_open-weight-ai-japanese-manga-progress.md

@@ -1,0 +1,1 @@
+../../../../researches/00932_nfs-as-kubernetes-storage-backend.md

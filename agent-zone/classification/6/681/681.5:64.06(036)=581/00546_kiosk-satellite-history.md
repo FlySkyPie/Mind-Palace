@@ -1,0 +1,1 @@
+../../../../researches/00546_kiosk-satellite-history.md

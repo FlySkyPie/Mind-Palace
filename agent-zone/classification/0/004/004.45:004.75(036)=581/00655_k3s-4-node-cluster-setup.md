@@ -1,0 +1,1 @@
+../../../../researches/00655_k3s-4-node-cluster-setup.md

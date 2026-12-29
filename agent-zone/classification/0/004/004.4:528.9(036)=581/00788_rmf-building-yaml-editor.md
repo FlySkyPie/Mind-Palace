@@ -1,0 +1,1 @@
+../../../../researches/00788_rmf-building-yaml-editor.md

@@ -1,0 +1,1 @@
+../../../../researches/00821_gazebo-gz-sim-zeromq-vs-official-sdk.md

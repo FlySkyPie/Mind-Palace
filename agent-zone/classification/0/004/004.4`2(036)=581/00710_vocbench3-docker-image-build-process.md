@@ -1,0 +1,1 @@
+../../../../researches/00710_vocbench3-docker-image-build-process.md

@@ -1,0 +1,1 @@
+../../../../researches/00657_etc-fstab-linux.md

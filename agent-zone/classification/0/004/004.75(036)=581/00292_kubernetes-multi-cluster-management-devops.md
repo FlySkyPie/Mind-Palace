@@ -1,0 +1,1 @@
+../../../../researches/00292_kubernetes-multi-cluster-management-devops.md

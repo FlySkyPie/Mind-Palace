@@ -1,0 +1,1 @@
+../../../../researches/00359_youjo-senki-gunbu-supreme-command.md

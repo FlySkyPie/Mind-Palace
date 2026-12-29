@@ -1,0 +1,1 @@
+../../../../researches/00335_electronics-pinout-database-management.md

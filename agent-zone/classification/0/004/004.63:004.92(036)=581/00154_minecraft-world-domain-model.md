@@ -1,0 +1,1 @@
+../../../../researches/00154_minecraft-world-domain-model.md

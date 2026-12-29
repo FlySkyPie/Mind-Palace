@@ -1,0 +1,1 @@
+../../../../researches/00038_grafana-geomap-dynamic-tiles-support.md

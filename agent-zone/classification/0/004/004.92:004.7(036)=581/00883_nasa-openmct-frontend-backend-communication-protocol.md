@@ -1,0 +1,1 @@
+../../../../researches/00883_nasa-openmct-frontend-backend-communication-protocol.md

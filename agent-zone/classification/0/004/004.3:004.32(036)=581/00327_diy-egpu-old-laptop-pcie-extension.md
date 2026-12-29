@@ -1,0 +1,1 @@
+../../../../researches/00327_diy-egpu-old-laptop-pcie-extension.md

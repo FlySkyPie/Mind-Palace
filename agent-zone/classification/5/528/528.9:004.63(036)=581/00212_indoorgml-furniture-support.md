@@ -1,0 +1,1 @@
+../../../../researches/00212_indoorgml-furniture-support.md

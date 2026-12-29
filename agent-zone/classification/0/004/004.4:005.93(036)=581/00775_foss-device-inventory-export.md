@@ -1,0 +1,1 @@
+../../../../researches/00775_foss-device-inventory-export.md

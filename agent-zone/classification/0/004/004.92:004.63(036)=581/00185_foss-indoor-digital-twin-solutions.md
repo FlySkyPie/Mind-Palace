@@ -1,0 +1,1 @@
+../../../../researches/00185_foss-indoor-digital-twin-solutions.md

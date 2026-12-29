@@ -1,0 +1,1 @@
+../../../../researches/00980_linux-dev-disk-symlink-generation.md

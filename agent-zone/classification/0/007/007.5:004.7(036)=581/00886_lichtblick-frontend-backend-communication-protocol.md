@@ -1,0 +1,1 @@
+../../../../researches/00886_lichtblick-frontend-backend-communication-protocol.md

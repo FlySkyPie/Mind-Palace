@@ -1,0 +1,1 @@
+../../../../researches/00930_buildroot-raspberry-pi-os-image.md

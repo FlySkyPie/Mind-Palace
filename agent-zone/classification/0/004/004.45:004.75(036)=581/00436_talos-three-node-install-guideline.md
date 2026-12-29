@@ -1,0 +1,1 @@
+../../../../researches/00436_talos-three-node-install-guideline.md

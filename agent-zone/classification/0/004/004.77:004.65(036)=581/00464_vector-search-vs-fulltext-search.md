@@ -1,0 +1,1 @@
+../../../../researches/00464_vector-search-vs-fulltext-search.md

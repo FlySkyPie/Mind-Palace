@@ -1,0 +1,1 @@
+../../../../researches/00364_smart-home-solutions.md

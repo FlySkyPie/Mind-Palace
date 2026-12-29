@@ -1,0 +1,1 @@
+../../../../researches/00782_open-robotics-middleware-framework.md

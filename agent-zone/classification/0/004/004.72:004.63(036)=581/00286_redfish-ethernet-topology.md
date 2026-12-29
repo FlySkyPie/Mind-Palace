@@ -1,0 +1,1 @@
+../../../../researches/00286_redfish-ethernet-topology.md

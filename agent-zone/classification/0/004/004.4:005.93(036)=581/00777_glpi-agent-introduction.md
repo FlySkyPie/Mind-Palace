@@ -1,0 +1,1 @@
+../../../../researches/00777_glpi-agent-introduction.md

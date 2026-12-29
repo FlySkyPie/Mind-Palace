@@ -1,0 +1,1 @@
+../../../../researches/00604_strata-4gb-vram-nvidia.md

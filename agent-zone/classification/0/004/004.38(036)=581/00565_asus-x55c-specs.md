@@ -1,0 +1,1 @@
+../../../../researches/00565_asus-x55c-specs.md

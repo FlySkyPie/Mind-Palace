@@ -1,0 +1,1 @@
+../../../../researches/00339_dmtf-cim-introduction.md

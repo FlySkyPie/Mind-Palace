@@ -1,0 +1,1 @@
+../../../../researches/00564_lan-dhcp-gateway-static-ip-rules.md

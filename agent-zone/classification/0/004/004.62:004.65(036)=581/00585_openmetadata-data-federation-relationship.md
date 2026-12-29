@@ -1,0 +1,1 @@
+../../../../researches/00585_openmetadata-data-federation-relationship.md

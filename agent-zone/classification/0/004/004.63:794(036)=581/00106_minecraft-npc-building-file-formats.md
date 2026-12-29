@@ -1,0 +1,1 @@
+../../../../researches/00106_minecraft-npc-building-file-formats.md

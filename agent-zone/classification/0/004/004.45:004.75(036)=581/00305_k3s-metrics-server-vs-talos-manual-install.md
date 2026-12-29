@@ -1,0 +1,1 @@
+../../../../researches/00305_k3s-metrics-server-vs-talos-manual-install.md

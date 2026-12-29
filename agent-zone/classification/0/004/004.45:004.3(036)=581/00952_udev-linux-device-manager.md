@@ -1,0 +1,1 @@
+../../../../researches/00952_udev-linux-device-manager.md

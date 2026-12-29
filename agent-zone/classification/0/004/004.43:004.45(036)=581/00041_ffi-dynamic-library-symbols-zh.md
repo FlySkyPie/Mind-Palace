@@ -1,0 +1,1 @@
+../../../../researches/00041_ffi-dynamic-library-symbols-zh.md

@@ -1,0 +1,1 @@
+../../../../researches/00304_k3s-helmchart-crd-vs-talos-helm-deployment.md

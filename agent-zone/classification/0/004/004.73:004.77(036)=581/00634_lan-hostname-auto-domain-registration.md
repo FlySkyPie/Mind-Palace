@@ -1,0 +1,1 @@
+../../../../researches/00634_lan-hostname-auto-domain-registration.md

@@ -1,0 +1,1 @@
+../../../../researches/01050_czkawka-alternatives-workaround-invalid-utf8.md

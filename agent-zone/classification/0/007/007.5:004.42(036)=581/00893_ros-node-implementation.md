@@ -1,0 +1,1 @@
+../../../../researches/00893_ros-node-implementation.md

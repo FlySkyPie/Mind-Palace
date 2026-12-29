@@ -1,0 +1,1 @@
+../../../../researches/00580_photo-to-gnm-tools.md

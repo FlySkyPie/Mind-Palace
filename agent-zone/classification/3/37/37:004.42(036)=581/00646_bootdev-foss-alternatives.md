@@ -1,0 +1,1 @@
+../../../../researches/00646_bootdev-foss-alternatives.md

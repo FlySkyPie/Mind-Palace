@@ -1,0 +1,1 @@
+../../../../researches/00313_amazon-bedrock-api-without-sdk.md

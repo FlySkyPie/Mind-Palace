@@ -1,0 +1,1 @@
+../../../../researches/00493_etl-multimodal-retrieval-paradigms.md

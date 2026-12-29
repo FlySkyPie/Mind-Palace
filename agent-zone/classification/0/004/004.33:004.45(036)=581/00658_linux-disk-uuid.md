@@ -1,0 +1,1 @@
+../../../../researches/00658_linux-disk-uuid.md

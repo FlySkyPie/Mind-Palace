@@ -1,0 +1,1 @@
+../../../../researches/00885_openmetadata-glossary-data-asset-association.md

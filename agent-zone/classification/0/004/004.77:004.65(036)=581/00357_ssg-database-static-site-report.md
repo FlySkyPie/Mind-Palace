@@ -1,0 +1,1 @@
+../../../../researches/00357_ssg-database-static-site-report.md

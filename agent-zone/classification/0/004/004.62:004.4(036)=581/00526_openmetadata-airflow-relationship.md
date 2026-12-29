@@ -1,0 +1,1 @@
+../../../../researches/00526_openmetadata-airflow-relationship.md

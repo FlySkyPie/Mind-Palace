@@ -1,0 +1,1 @@
+../../../../researches/00520_openmetadata-sharepoint-data-entity.md

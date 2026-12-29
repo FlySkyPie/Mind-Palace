@@ -1,0 +1,1 @@
+../../../../researches/00287_redfish-homelab-cabling-topology.md

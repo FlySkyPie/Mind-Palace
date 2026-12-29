@@ -1,0 +1,1 @@
+../../../../researches/00674_makita-battery-tool-electrical-connections.md

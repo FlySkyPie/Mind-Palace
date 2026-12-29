@@ -1,0 +1,1 @@
+../../../../researches/00732_authelia-app-authn-identity-retrieval.md

@@ -1,0 +1,1 @@
+../../../../researches/00778_grafana-indoor-map-foss.md

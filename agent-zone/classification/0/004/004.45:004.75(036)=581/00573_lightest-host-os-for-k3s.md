@@ -1,0 +1,1 @@
+../../../../researches/00573_lightest-host-os-for-k3s.md

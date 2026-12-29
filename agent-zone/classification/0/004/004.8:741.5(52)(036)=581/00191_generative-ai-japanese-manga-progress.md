@@ -1,0 +1,1 @@
+../../../../researches/00191_generative-ai-japanese-manga-progress.md

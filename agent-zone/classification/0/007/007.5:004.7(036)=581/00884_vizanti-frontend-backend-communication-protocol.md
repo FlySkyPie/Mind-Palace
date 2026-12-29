@@ -1,0 +1,1 @@
+../../../../researches/00884_vizanti-frontend-backend-communication-protocol.md

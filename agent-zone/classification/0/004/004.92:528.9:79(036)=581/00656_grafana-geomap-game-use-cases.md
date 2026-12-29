@@ -1,0 +1,1 @@
+../../../../researches/00656_grafana-geomap-game-use-cases.md

@@ -1,0 +1,1 @@
+../../../../researches/00054_cuberite-plugin-folder-structure-and-installation.md

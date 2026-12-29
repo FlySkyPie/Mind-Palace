@@ -1,0 +1,1 @@
+../../../../researches/00301_k3s-vs-talos-linux-resource-usage-comparison.md

@@ -1,0 +1,1 @@
+../../../../researches/00726_triliumnext-plugin-extension-mechanism.md

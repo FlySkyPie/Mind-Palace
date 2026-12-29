@@ -1,0 +1,1 @@
+../../../../researches/01100_fastapi-content-negotiation-best-practices.md

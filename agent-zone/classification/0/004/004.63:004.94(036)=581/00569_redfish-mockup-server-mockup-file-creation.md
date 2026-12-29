@@ -1,0 +1,1 @@
+../../../../researches/00569_redfish-mockup-server-mockup-file-creation.md

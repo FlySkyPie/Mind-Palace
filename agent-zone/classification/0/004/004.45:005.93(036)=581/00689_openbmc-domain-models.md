@@ -1,0 +1,1 @@
+../../../../researches/00689_openbmc-domain-models.md

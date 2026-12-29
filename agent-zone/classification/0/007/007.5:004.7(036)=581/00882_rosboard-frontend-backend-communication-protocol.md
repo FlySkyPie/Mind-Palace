@@ -1,0 +1,1 @@
+../../../../researches/00882_rosboard-frontend-backend-communication-protocol.md

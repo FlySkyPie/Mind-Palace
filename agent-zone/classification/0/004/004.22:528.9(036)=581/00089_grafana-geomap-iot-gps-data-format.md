@@ -1,0 +1,1 @@
+../../../../researches/00089_grafana-geomap-iot-gps-data-format.md

@@ -1,0 +1,1 @@
+../../../../researches/00861_selfservice-signup-portal-auto-provision-docker-k8s.md

@@ -1,0 +1,1 @@
+../../../../researches/00471_k3s-servicelb-vs-metallb.md

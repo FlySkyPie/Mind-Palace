@@ -1,0 +1,1 @@
+../../../../researches/00316_amazon-bedrock-application-inference-profiles-openai-compatibility.md

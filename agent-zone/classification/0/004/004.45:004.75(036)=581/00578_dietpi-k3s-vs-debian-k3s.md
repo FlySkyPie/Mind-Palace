@@ -1,0 +1,1 @@
+../../../../researches/00578_dietpi-k3s-vs-debian-k3s.md

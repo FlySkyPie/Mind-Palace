@@ -1,0 +1,1 @@
+../../../../researches/00388_seaweedfs-jbod-storage-pool.md

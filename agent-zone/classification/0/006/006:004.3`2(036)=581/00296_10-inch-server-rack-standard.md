@@ -1,0 +1,1 @@
+../../../../researches/00296_10-inch-server-rack-standard.md

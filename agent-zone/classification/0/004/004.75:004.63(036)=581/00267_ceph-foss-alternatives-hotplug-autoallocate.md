@@ -1,0 +1,1 @@
+../../../../researches/00267_ceph-foss-alternatives-hotplug-autoallocate.md

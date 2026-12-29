@@ -1,0 +1,1 @@
+../../../../researches/00671_makita-lxt.md

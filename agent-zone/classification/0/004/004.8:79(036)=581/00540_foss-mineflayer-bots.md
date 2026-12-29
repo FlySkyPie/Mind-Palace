@@ -1,0 +1,1 @@
+../../../../researches/00540_foss-mineflayer-bots.md

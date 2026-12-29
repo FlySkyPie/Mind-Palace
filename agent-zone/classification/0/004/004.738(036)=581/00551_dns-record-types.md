@@ -1,0 +1,1 @@
+../../../../researches/00551_dns-record-types.md

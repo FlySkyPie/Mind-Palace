@@ -1,0 +1,1 @@
+../../../../researches/00195_indoorgml-competitors-and-ecosystem.md

@@ -1,0 +1,1 @@
+../../../../researches/00092_behavior-tree-sample-library-data-structure.md

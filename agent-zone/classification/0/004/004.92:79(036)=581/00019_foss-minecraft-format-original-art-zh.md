@@ -1,0 +1,1 @@
+../../../../researches/00019_foss-minecraft-format-original-art-zh.md

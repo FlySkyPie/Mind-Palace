@@ -1,0 +1,1 @@
+../../../../researches/00832_domain-driven-design.md

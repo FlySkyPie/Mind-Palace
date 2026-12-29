@@ -1,0 +1,1 @@
+../../../../researches/00442_firefox-selfhosted-llm-translate-extensions.md

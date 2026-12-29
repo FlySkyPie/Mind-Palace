@@ -1,0 +1,1 @@
+../../../../researches/00905_glpi-agent.md

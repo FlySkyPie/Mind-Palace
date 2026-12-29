@@ -1,0 +1,1 @@
+../../../../researches/00926_what-is-squashfs.md

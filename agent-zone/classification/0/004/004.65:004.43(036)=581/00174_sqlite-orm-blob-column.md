@@ -1,0 +1,1 @@
+../../../../researches/00174_sqlite-orm-blob-column.md

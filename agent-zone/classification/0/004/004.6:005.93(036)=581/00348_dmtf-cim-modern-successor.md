@@ -1,0 +1,1 @@
+../../../../researches/00348_dmtf-cim-modern-successor.md

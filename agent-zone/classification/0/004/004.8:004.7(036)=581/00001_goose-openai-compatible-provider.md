@@ -1,0 +1,1 @@
+../../../../researches/00001_goose-openai-compatible-provider.md

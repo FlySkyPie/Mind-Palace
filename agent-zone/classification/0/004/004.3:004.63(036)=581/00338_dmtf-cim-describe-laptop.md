@@ -1,0 +1,1 @@
+../../../../researches/00338_dmtf-cim-describe-laptop.md

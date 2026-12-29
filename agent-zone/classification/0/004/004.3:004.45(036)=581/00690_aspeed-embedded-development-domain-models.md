@@ -1,0 +1,1 @@
+../../../../researches/00690_aspeed-embedded-development-domain-models.md

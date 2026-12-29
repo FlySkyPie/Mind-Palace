@@ -1,0 +1,1 @@
+../../../../researches/00747_python-xml-generation-methods.md

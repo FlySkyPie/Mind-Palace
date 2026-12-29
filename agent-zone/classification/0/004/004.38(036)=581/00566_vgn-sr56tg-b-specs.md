@@ -1,0 +1,1 @@
+../../../../researches/00566_vgn-sr56tg-b-specs.md

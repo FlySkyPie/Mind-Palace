@@ -1,0 +1,1 @@
+../../../../researches/00693_openmetadata-glossary-i18n-support.md

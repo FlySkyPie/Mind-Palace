@@ -1,0 +1,1 @@
+../../../../researches/00662_ansible-curl-pipe-sudo-bash.md

@@ -1,0 +1,1 @@
+../../../../researches/00163_ean-barcode-logic-registration-database-zh.md

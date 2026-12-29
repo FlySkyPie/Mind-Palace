@@ -1,0 +1,1 @@
+../../../../researches/01049_krokiet-save-results-invalid-utf8.md

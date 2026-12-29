@@ -1,0 +1,1 @@
+../../../../researches/00654_lenopow-alternatives-non-lenovo-laptops.md

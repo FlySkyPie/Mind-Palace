@@ -1,0 +1,1 @@
+../../../../researches/00023_bitbake-general-cpp-build-zh.md

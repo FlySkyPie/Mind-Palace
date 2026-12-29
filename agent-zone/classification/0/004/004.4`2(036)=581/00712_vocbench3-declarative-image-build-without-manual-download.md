@@ -1,0 +1,1 @@
+../../../../researches/00712_vocbench3-declarative-image-build-without-manual-download.md

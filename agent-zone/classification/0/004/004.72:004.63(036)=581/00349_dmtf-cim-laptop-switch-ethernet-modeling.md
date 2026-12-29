@@ -1,0 +1,1 @@
+../../../../researches/00349_dmtf-cim-laptop-switch-ethernet-modeling.md

@@ -1,0 +1,1 @@
+../../../../researches/00356_strapi-headless-cms.md

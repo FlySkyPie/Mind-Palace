@@ -1,0 +1,1 @@
+../../../../researches/00550_homelab-naming-conventions.md

@@ -1,0 +1,1 @@
+../../../../researches/00909_rdrit-glpi-agent-host-inventory.md

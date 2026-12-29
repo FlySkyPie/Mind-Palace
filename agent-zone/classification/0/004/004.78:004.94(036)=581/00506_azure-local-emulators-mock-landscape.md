@@ -1,0 +1,1 @@
+../../../../researches/00506_azure-local-emulators-mock-landscape.md

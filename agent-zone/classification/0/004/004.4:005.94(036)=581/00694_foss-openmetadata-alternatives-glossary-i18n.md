@@ -1,0 +1,1 @@
+../../../../researches/00694_foss-openmetadata-alternatives-glossary-i18n.md

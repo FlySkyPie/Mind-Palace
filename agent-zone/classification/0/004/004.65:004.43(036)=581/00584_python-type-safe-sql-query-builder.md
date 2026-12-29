@@ -1,0 +1,1 @@
+../../../../researches/00584_python-type-safe-sql-query-builder.md

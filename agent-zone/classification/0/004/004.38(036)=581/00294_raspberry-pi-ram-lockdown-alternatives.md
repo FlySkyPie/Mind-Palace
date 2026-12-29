@@ -1,0 +1,1 @@
+../../../../researches/00294_raspberry-pi-ram-lockdown-alternatives.md

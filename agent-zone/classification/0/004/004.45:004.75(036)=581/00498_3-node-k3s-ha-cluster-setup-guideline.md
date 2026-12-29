@@ -1,0 +1,1 @@
+../../../../researches/00498_3-node-k3s-ha-cluster-setup-guideline.md

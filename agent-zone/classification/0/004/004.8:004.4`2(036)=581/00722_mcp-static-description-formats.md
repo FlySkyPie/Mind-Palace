@@ -1,0 +1,1 @@
+../../../../researches/00722_mcp-static-description-formats.md

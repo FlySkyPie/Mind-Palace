@@ -1,0 +1,1 @@
+../../../../researches/00756_frontend-docker-runtime-configuration.md

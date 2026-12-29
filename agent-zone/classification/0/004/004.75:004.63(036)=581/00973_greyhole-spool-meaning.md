@@ -1,0 +1,1 @@
+../../../../researches/00973_greyhole-spool-meaning.md

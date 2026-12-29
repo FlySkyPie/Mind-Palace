@@ -1,0 +1,1 @@
+../../../../researches/01046_python-uart-communication-best-practices.md

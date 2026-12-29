@@ -1,0 +1,1 @@
+../../../../researches/00558_gcp-dns-domain-naming-rules.md

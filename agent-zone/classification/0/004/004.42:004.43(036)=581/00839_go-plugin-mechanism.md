@@ -1,0 +1,1 @@
+../../../../researches/00839_go-plugin-mechanism.md

@@ -1,0 +1,1 @@
+../../../../researches/00779_openstreetmap-simple-indoor-tagging.md

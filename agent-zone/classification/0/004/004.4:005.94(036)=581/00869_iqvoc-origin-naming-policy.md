@@ -1,0 +1,1 @@
+../../../../researches/00869_iqvoc-origin-naming-policy.md

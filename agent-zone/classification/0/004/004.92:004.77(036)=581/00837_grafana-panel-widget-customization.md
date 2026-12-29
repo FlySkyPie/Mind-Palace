@@ -1,0 +1,1 @@
+../../../../researches/00837_grafana-panel-widget-customization.md

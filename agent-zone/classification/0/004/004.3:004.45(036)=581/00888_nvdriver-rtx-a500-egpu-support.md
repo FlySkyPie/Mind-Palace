@@ -1,0 +1,1 @@
+../../../../researches/00888_nvdriver-rtx-a500-egpu-support.md

@@ -1,0 +1,1 @@
+../../../../researches/00579_kairos-install-and-k3s-setup-guide.md

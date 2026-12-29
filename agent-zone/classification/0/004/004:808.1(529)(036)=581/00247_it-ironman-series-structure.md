@@ -1,0 +1,1 @@
+../../../../researches/00247_it-ironman-series-structure.md

@@ -1,0 +1,1 @@
+../../../../researches/00731_authelia-ldap-auth-proxy-docker-compose.md

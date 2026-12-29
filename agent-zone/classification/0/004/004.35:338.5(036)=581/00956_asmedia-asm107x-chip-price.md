@@ -1,0 +1,1 @@
+../../../../researches/00956_asmedia-asm107x-chip-price.md

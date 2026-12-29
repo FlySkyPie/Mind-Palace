@@ -1,0 +1,1 @@
+../../../../researches/00314_amazon-bedrock-openai-compatible-api.md

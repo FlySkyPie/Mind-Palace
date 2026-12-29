@@ -1,0 +1,1 @@
+../../../../researches/00570_redfish-resources-for-consumer-laptops.md

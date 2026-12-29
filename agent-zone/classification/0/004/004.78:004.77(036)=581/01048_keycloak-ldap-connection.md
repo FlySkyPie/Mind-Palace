@@ -1,0 +1,1 @@
+../../../../researches/01048_keycloak-ldap-connection.md

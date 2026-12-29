@@ -1,0 +1,1 @@
+../../../../researches/00366_hardware-dump-linux-zh.md

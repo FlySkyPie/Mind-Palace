@@ -1,0 +1,1 @@
+../../../../researches/00723_iqvoc-database-schema.md

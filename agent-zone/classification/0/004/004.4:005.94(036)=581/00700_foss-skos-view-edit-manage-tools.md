@@ -1,0 +1,1 @@
+../../../../researches/00700_foss-skos-view-edit-manage-tools.md

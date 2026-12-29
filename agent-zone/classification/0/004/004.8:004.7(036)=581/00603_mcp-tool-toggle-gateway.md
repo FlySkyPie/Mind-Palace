@@ -1,0 +1,1 @@
+../../../../researches/00603_mcp-tool-toggle-gateway.md

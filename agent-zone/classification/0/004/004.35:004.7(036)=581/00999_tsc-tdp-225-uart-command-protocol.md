@@ -1,0 +1,1 @@
+../../../../researches/00999_tsc-tdp-225-uart-command-protocol.md

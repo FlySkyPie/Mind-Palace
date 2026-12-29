@@ -1,0 +1,1 @@
+../../../../researches/00342_pywbem-openpegasus-sblim-wmi.md

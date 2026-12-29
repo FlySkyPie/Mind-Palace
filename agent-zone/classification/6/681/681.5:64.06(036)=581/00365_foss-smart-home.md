@@ -1,0 +1,1 @@
+../../../../researches/00365_foss-smart-home.md

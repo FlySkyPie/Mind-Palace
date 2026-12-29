@@ -1,0 +1,1 @@
+../../../../researches/00692_crush-provider-type-responses-vs-completions.md

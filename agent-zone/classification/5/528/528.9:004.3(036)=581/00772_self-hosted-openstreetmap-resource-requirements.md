@@ -1,0 +1,1 @@
+../../../../researches/00772_self-hosted-openstreetmap-resource-requirements.md

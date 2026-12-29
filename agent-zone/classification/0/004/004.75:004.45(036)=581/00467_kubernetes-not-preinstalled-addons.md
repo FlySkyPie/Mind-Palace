@@ -1,0 +1,1 @@
+../../../../researches/00467_kubernetes-not-preinstalled-addons.md

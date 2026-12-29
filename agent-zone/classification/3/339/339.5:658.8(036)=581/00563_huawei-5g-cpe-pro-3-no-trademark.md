@@ -1,0 +1,1 @@
+../../../../researches/00563_huawei-5g-cpe-pro-3-no-trademark.md

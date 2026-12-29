@@ -1,0 +1,1 @@
+../../../../researches/00944_ubuntu-usb-drive-automount.md

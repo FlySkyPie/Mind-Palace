@@ -1,0 +1,1 @@
+../../../../researches/00047_kodus-jira-ticket-review.md

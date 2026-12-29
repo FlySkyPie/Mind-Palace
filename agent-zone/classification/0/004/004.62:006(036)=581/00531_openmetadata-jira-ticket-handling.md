@@ -1,0 +1,1 @@
+../../../../researches/00531_openmetadata-jira-ticket-handling.md

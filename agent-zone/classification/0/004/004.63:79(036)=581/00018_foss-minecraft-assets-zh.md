@@ -1,0 +1,1 @@
+../../../../researches/00018_foss-minecraft-assets-zh.md

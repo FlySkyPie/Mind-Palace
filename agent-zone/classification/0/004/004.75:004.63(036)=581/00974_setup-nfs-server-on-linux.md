@@ -1,0 +1,1 @@
+../../../../researches/00974_setup-nfs-server-on-linux.md

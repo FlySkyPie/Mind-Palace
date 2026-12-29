@@ -1,0 +1,1 @@
+../../../../researches/00594_openmetadata-connector.md

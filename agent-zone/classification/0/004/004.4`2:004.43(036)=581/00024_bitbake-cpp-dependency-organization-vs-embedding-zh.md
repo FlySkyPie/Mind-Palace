@@ -1,0 +1,1 @@
+../../../../researches/00024_bitbake-cpp-dependency-organization-vs-embedding-zh.md

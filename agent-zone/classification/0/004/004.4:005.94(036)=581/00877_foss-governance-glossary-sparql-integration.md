@@ -1,0 +1,1 @@
+../../../../researches/00877_foss-governance-glossary-sparql-integration.md

@@ -1,0 +1,1 @@
+../../../../researches/00763_jira-board-scope-ticket-coverage.md

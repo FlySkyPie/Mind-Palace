@@ -1,0 +1,1 @@
+../../../../researches/00305_aws-bedrock-application-inference-profile.md

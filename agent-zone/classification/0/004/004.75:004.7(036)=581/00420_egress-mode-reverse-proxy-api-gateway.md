@@ -1,0 +1,1 @@
+../../../../researches/00420_egress-mode-reverse-proxy-api-gateway.md

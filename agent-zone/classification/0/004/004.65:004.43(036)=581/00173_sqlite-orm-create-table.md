@@ -1,0 +1,1 @@
+../../../../researches/00173_sqlite-orm-create-table.md

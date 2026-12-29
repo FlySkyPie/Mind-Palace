@@ -1,0 +1,1 @@
+../../../../researches/00510_lan-hostname-resolution.md

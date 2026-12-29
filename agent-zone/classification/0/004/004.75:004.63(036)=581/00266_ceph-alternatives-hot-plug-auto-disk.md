@@ -1,0 +1,1 @@
+../../../../researches/00266_ceph-alternatives-hot-plug-auto-disk.md

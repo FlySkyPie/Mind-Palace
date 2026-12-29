@@ -1,0 +1,1 @@
+../../../../researches/00290_colmap-per-image-mask.md

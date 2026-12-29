@@ -1,0 +1,1 @@
+../../../../researches/00769_grafana-geomap-openstreetmap-tiles.md

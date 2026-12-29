@@ -1,0 +1,1 @@
+../../../../researches/00307_aws-bedrock-projects-vs-inference-profiles.md

@@ -1,0 +1,1 @@
+../../../../researches/00033_bluemap-alternatives-for-cuberite.md

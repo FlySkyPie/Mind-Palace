@@ -1,0 +1,1 @@
+../../../../researches/00028_setup-empty-bitbake-project-for-cpp-target-zh.md

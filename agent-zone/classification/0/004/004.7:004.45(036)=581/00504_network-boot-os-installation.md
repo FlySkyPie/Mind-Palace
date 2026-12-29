@@ -1,0 +1,1 @@
+../../../../researches/00504_network-boot-os-installation.md

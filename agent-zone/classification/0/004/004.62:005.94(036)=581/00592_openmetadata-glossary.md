@@ -1,0 +1,1 @@
+../../../../researches/00592_openmetadata-glossary.md

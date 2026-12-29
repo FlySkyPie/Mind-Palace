@@ -1,0 +1,1 @@
+../../../../researches/00906_glpi-agent-usage-guide.md

@@ -1,0 +1,1 @@
+../../../../researches/00698_skos-data-governance-glossary-compatibility.md

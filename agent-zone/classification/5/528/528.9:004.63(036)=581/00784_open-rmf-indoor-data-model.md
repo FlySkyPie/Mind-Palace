@@ -1,0 +1,1 @@
+../../../../researches/00784_open-rmf-indoor-data-model.md

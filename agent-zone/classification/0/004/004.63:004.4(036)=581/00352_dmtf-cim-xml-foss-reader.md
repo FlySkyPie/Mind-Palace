@@ -1,0 +1,1 @@
+../../../../researches/00352_dmtf-cim-xml-foss-reader.md

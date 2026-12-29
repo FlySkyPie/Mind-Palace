@@ -1,0 +1,1 @@
+../../../../researches/00868_homelab-zero-trust-infrastructure.md

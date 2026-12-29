@@ -1,0 +1,1 @@
+../../../../researches/00962_embedded-linux-ipc-beyond-dbus.md

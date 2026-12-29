@@ -1,0 +1,1 @@
+../../../../researches/00037_cuberite-plugin-http-server-and-image-api-zh.md

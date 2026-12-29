@@ -1,0 +1,1 @@
+../../../../researches/00682_openmetadata-connector-multiple-servicesource.md

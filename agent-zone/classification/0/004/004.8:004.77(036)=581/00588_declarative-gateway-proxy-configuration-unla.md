@@ -1,0 +1,1 @@
+../../../../researches/00588_declarative-gateway-proxy-configuration-unla.md

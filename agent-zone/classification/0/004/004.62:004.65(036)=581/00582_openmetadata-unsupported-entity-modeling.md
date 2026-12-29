@@ -1,0 +1,1 @@
+../../../../researches/00582_openmetadata-unsupported-entity-modeling.md

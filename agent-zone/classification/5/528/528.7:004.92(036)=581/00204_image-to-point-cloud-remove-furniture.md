@@ -1,0 +1,1 @@
+../../../../researches/00204_image-to-point-cloud-remove-furniture.md

@@ -1,0 +1,1 @@
+../../../../researches/00586_glpi-foss-alternatives.md

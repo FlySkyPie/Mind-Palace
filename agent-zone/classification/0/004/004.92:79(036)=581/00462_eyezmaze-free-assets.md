@@ -1,0 +1,1 @@
+../../../../researches/00462_eyezmaze-free-assets.md

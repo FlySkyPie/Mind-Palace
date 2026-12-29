@@ -1,0 +1,1 @@
+../../../../researches/00254_grafana-beginners-domain-knowledge.md

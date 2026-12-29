@@ -1,0 +1,1 @@
+../../../../researches/00670_makita-battery-4-pin-interface.md

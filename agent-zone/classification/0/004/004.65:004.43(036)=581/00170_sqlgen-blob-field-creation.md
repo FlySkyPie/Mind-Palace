@@ -1,0 +1,1 @@
+../../../../researches/00170_sqlgen-blob-field-creation.md

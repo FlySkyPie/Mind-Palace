@@ -1,0 +1,1 @@
+../../../../researches/00501_hotel-staff-job-titles-and-official-occupational-names.md

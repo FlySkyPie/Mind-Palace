@@ -1,0 +1,1 @@
+../../../../researches/00020_minecraft-assets-data-structure-zh.md

@@ -1,0 +1,1 @@
+../../../../researches/00042_cuberite-c-cpp-plugin-dynamic-library-guideline.md

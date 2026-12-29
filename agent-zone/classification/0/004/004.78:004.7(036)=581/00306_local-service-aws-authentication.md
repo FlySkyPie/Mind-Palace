@@ -1,0 +1,1 @@
+../../../../researches/00306_local-service-aws-authentication.md

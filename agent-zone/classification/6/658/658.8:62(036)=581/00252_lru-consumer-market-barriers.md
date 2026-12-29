@@ -1,0 +1,1 @@
+../../../../researches/00252_lru-consumer-market-barriers.md

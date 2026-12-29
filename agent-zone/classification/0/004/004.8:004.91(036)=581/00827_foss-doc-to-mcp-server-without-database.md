@@ -1,0 +1,1 @@
+../../../../researches/00827_foss-doc-to-mcp-server-without-database.md

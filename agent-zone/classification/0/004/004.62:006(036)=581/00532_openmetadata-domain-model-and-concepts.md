@@ -1,0 +1,1 @@
+../../../../researches/00532_openmetadata-domain-model-and-concepts.md

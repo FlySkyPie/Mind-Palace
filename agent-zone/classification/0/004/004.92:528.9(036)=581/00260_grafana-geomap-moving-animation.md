@@ -1,0 +1,1 @@
+../../../../researches/00260_grafana-geomap-moving-animation.md

@@ -1,0 +1,1 @@
+../../../../researches/00431_ssg-blog-solutions.md

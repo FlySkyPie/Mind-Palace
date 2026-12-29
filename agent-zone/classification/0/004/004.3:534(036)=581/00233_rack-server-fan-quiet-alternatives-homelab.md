@@ -1,0 +1,1 @@
+../../../../researches/00233_rack-server-fan-quiet-alternatives-homelab.md

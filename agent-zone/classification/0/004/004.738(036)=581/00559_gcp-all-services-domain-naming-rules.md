@@ -1,0 +1,1 @@
+../../../../researches/00559_gcp-all-services-domain-naming-rules.md

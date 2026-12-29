@@ -1,0 +1,1 @@
+../../../../researches/00265_foss-handheld-3ds-like-hardware.md

@@ -1,0 +1,1 @@
+../../../../researches/00665_rdf-and-ontology-relationship.md

@@ -1,0 +1,1 @@
+../../../../researches/00730_ldap-auth-proxy-foss.md

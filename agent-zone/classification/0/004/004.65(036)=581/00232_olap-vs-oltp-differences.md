@@ -1,0 +1,1 @@
+../../../../researches/00232_olap-vs-oltp-differences.md

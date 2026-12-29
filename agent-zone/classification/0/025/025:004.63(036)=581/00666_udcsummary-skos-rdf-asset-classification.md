@@ -1,0 +1,1 @@
+../../../../researches/00666_udcsummary-skos-rdf-asset-classification.md

@@ -1,0 +1,1 @@
+../../../../researches/00425_ssg-pure-markdown-sidecar-meta.md

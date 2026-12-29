@@ -1,0 +1,1 @@
+../../../../researches/00781_foss-3d-visualization-for-inventory-and-warehouse.md

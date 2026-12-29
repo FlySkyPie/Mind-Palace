@@ -1,0 +1,1 @@
+../../../../researches/00684_openmetadata-jira-connector.md

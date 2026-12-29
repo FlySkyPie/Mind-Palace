@@ -1,0 +1,1 @@
+../../../../researches/00512_ansible-linux-hardware-inventory.md

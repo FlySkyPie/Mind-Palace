@@ -1,0 +1,1 @@
+../../../../researches/00171_cpp-sqlite-type-safe-query-builders.md

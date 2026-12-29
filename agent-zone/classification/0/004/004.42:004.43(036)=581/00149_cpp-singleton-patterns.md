@@ -1,0 +1,1 @@
+../../../../researches/00149_cpp-singleton-patterns.md

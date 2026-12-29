@@ -1,0 +1,1 @@
+../../../../researches/00271_moosefs-hardware-requirements.md

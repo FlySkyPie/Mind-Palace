@@ -1,0 +1,1 @@
+../../../../researches/00070_skill-md-format-folder-structure.md
